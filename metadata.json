@@ -1,0 +1,6 @@
+{
+  "name": "Udayan Islamic School",
+  "description": "উদয়ন ইসলামিক স্কুল — ইসলামী মূল্যবোধ ও আধুনিক শিক্ষার সমন্বয়। প্লে, নার্সারি, ১ম–৩য় শ্রেণি ও আফটার-স্কুল মক্তব এবং ২০২৭ শিক্ষাবর্ষের অনলাইন ভর্তি।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Colorful child-friendly Islamic classroom">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#EDE5D2"/>
+    </linearGradient>
+    
+  <pattern id="p1" width="64" height="64" patternUnits="userSpaceOnUse">
+    <path d="M32 4 L39 25 L60 32 L39 39 L32 60 L25 39 L4 32 L25 25 Z" fill="none" stroke="#0B4D3A" stroke-opacity="0.05" stroke-width="1"/>
+    <circle cx="32" cy="32" r="5" fill="none" stroke="#0B4D3A" stroke-opacity="0.05" stroke-width="1"/>
+  </pattern>
+
+  </defs>
+  <rect width="800" height="560" fill="url(#wall)"/>
+  <rect width="800" height="560" fill="url(#p1)"/>
+  <!-- Floor -->
+  <rect x="0" y="385" width="800" height="175" fill="#D9C8A2"/>
+  <rect x="0" y="380" width="800" height="10" fill="#0B4D3A"/>
+  <!-- Whiteboard with learning letters -->
+  <rect x="130" y="88" width="410" height="205" rx="12" fill="#FFFFFF" stroke="#0B4D3A" stroke-width="8"/>
+  <text x="335" y="155" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#0B4D3A" font-weight="700">أ · ب · ت</text>
+  <text x="335" y="210" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#C9A24B" font-weight="600">অ · আ · ক  |  A · B · C</text>
+  <rect x="180" y="242" width="310" height="10" rx="5" fill="#E8F1EC"/>
+  <rect x="180" y="242" width="210" height="10" rx="5" fill="#0B4D3A"/>
+  <!-- Window on right -->
+  <path d="M595 305 V150 Q595 92 668 62 Q740 92 740 150 V305 Z" fill="#DDEEE6" stroke="#C9A24B" stroke-width="6"/>
+  <line x1="668" y1="62" x2="668" y2="305" stroke="#C9A24B" stroke-width="4"/>
+  <line x1="595" y1="190" x2="740" y2="190" stroke="#C9A24B" stroke-width="4"/>
+  <!-- Bunting garlands -->
+  <path d="M0 40 Q200 105 400 40 Q600 105 800 40" fill="none" stroke="#0B4D3A" stroke-width="2"/>
+  <polygon points="90,62 115,66 100,96" fill="#C9A24B"/>
+  <polygon points="150,70 175,70 162,102" fill="#0B4D3A"/>
+  <polygon points="210,68 235,63 226,97" fill="#E8A84B"/>
+  <polygon points="480,68 505,72 490,102" fill="#2A7A62"/>
+  <polygon points="540,72 565,68 552,102" fill="#C9A24B"/>
+  <polygon points="600,62 625,58 615,92" fill="#0B4D3A"/>
+  <!-- Alphabet blocks & colorful floor rug -->
+  <ellipse cx="400" cy="480" rx="280" ry="48" fill="#0B4D3A" opacity="0.16"/>
+  <ellipse cx="400" cy="480" rx="240" ry="38" fill="#126950"/>
+  <ellipse cx="400" cy="480" rx="205" ry="28" fill="none" stroke="#E8D29B" stroke-width="2" stroke-dasharray="8 6"/>
+  <!-- Kid desks -->
+  <g transform="translate(105, 365)">
+    <rect x="0" y="0" width="150" height="18" rx="8" fill="#C9A24B"/>
+    <rect x="16" y="18" width="12" height="72" rx="4" fill="#0B4D3A"/>
+    <rect x="122" y="18" width="12" height="72" rx="4" fill="#0B4D3A"/>
+  </g>
+  <g transform="translate(325, 378)">
+    <rect x="0" y="0" width="150" height="18" rx="8" fill="#2A7A62"/>
+    <rect x="16" y="18" width="12" height="72" rx="4" fill="#0B4D3A"/>
+    <rect x="122" y="18" width="12" height="72" rx="4" fill="#0B4D3A"/>
+  </g>
+  <g transform="translate(545, 365)">
+    <rect x="0" y="0" width="150" height="18" rx="8" fill="#C9A24B"/>
+    <rect x="16" y="18" width="12" height="72" rx="4" fill="#0B4D3A"/>
+    <rect x="122" y="18" width="12" height="72" rx="4" fill="#0B4D3A"/>
+  </g>
+  <!-- Plant pot -->
+  <g transform="translate(46, 265)">
+    <rect x="14" y="68" width="44" height="46" rx="8" fill="#C9A24B"/>
+    <path d="M36 68 Q12 36 22 10 Q40 28 36 68 Z" fill="#0B4D3A"/>
+    <path d="M36 68 Q62 34 52 8 Q34 30 36 68 Z" fill="#186850"/>
+  </g>
+</svg>

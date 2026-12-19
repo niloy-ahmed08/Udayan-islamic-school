@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Sunlit modern Islamic school classroom illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#073528"/>
+      <stop offset="55%" stop-color="#0B4D3A"/>
+      <stop offset="100%" stop-color="#135D47"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="78%" cy="24%" r="48%">
+      <stop offset="0%" stop-color="#E8D29B" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#C9A24B" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0B4D3A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="archLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F1E1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#C9A24B" stop-opacity="0.02"/>
+    </linearGradient>
+    
+  <pattern id="geoHero" width="64" height="64" patternUnits="userSpaceOnUse">
+    <path d="M32 4 L39 25 L60 32 L39 39 L32 60 L25 39 L4 32 L25 25 Z" fill="none" stroke="#E8D29B" stroke-opacity="0.08" stroke-width="1"/>
+    <circle cx="32" cy="32" r="5" fill="none" stroke="#E8D29B" stroke-opacity="0.08" stroke-width="1"/>
+  </pattern>
+
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#geoHero)"/>
+  <rect width="1600" height="900" fill="url(#sun)"/>
+
+  <!-- Three pointed Islamic classroom windows letting in warm golden light -->
+  <g transform="translate(880, 90)">
+    <path d="M0 390 V160 Q0 70 85 0 Q170 70 170 160 V390 Z" fill="url(#archLight)" stroke="#C9A24B" stroke-opacity="0.35" stroke-width="2"/>
+    <path d="M210 390 V160 Q210 70 295 0 Q380 70 380 160 V390 Z" fill="url(#archLight)" stroke="#C9A24B" stroke-opacity="0.35" stroke-width="2"/>
+    <path d="M420 390 V160 Q420 70 505 0 Q590 70 590 160 V390 Z" fill="url(#archLight)" stroke="#C9A24B" stroke-opacity="0.35" stroke-width="2"/>
+    <!-- Window lattice bars -->
+    <g stroke="#E8D29B" stroke-opacity="0.22" stroke-width="2">
+      <line x1="85" y1="45" x2="85" y2="390"/><line x1="295" y1="45" x2="295" y2="390"/><line x1="505" y1="45" x2="505" y2="390"/>
+      <line x1="15" y1="200" x2="155" y2="200"/><line x1="225" y1="200" x2="365" y2="200"/><line x1="435" y1="200" x2="575" y2="200"/>
+      <line x1="0" y1="300" x2="170" y2="300"/><line x1="210" y1="300" x2="380" y2="300"/><line x1="420" y1="300" x2="590" y2="300"/>
+    </g>
+    <!-- Soft floor light rays -->
+    <polygon points="0,390 170,390 40,810 -220,810" fill="#E8D29B" opacity="0.06"/>
+    <polygon points="210,390 380,390 280,810 20,810" fill="#E8D29B" opacity="0.05"/>
+    <polygon points="420,390 590,390 560,810 280,810" fill="#E8D29B" opacity="0.04"/>
+  </g>
+
+  <!-- Classroom wainscoting & warm wooden floor -->
+  <rect x="0" y="610" width="1600" height="290" fill="#062B20" opacity="0.72"/>
+  <line x1="0" y1="610" x2="1600" y2="610" stroke="#C9A24B" stroke-opacity="0.3" stroke-width="2"/>
+
+  <!-- Bookshelf & modern globe silhouette on right -->
+  <g transform="translate(1060, 480)" opacity="0.58">
+    <rect x="0" y="0" width="420" height="175" rx="8" fill="#08382A" stroke="#C9A24B" stroke-opacity="0.4" stroke-width="2"/>
+    <line x1="0" y1="58" x2="420" y2="58" stroke="#C9A24B" stroke-opacity="0.3" stroke-width="2"/>
+    <line x1="0" y1="116" x2="420" y2="116" stroke="#C9A24B" stroke-opacity="0.3" stroke-width="2"/>
+    <!-- Colorful muted book spines -->
+    <rect x="26" y="16" width="18" height="42" rx="2" fill="#C9A24B"/>
+    <rect x="48" y="22" width="14" height="36" rx="2" fill="#E8D29B"/>
+    <rect x="66" y="14" width="22" height="44" rx="2" fill="#2A7A62"/>
+    <rect x="92" y="20" width="16" height="38" rx="2" fill="#D4AF6A"/>
+    <rect x="135" y="18" width="20" height="40" rx="2" fill="#3D8A72"/>
+    <rect x="160" y="12" width="16" height="46" rx="2" fill="#C9A24B"/>
+    <rect x="180" y="22" width="18" height="36" rx="2" fill="#E8F1EC"/>
+    <rect x="245" y="72" width="18" height="44" rx="2" fill="#E8D29B"/>
+    <rect x="268" y="68" width="22" height="48" rx="2" fill="#C9A24B"/>
+    <rect x="296" y="76" width="16" height="40" rx="2" fill="#2A7A62"/>
+    <rect x="318" y="70" width="20" height="46" rx="2" fill="#FAF7F0"/>
+    <!-- Globe -->
+    <circle cx="355" cy="24" r="24" fill="#186850" stroke="#C9A24B" stroke-width="2"/>
+    <path d="M335 24 Q355 8 375 24 Q355 40 335 24 Z" fill="none" stroke="#E8D29B" stroke-width="1.2"/>
+    <line x1="355" y1="0" x2="355" y2="48" stroke="#E8D29B" stroke-width="1.2"/>
+  </g>
+
+  <!-- Foreground stylized student desks & open rehal/books -->
+  <g transform="translate(880, 650)" opacity="0.48">
+    <rect x="0" y="30" width="220" height="18" rx="6" fill="#C9A24B"/>
+    <rect x="20" y="48" width="14" height="110" rx="4" fill="#A68232"/>
+    <rect x="186" y="48" width="14" height="110" rx="4" fill="#A68232"/>
+    <!-- Open book -->
+    <path d="M68 28 Q96 10 112 28 Q128 10 156 28 L156 32 L68 32 Z" fill="#FAF7F0"/>
+    <line x1="112" y1="18" x2="112" y2="32" stroke="#0B4D3A" stroke-width="2"/>
+
+    <rect x="290" y="45" width="230" height="18" rx="6" fill="#C9A24B"/>
+    <rect x="310" y="63" width="14" height="110" rx="4" fill="#A68232"/>
+    <rect x="486" y="63" width="14" height="110" rx="4" fill="#A68232"/>
+    <!-- Pencil cup -->
+    <rect x="455" y="22" width="24" height="23" rx="3" fill="#2A7A62"/>
+    <line x1="461" y1="22" x2="458" y2="4" stroke="#E8D29B" stroke-width="4" stroke-linecap="round"/>
+    <line x1="471" y1="22" x2="475" y2="7" stroke="#FAF7F0" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Hanging Islamic lantern accents -->
+  <g stroke="#E8D29B" stroke-opacity="0.4" fill="#C9A24B" fill-opacity="0.18">
+    <line x1="1175" y1="0" x2="1175" y2="110" stroke-width="1.5"/>
+    <path d="M1160 110 L1175 94 L1190 110 L1190 140 L1175 156 L1160 140 Z"/>
+    <line x1="1385" y1="0" x2="1385" y2="85" stroke-width="1.5"/>
+    <path d="M1370 85 L1385 69 L1400 85 L1400 115 L1385 131 L1370 115 Z"/>
+  </g>
+
+  <!-- Decorative corner gold crescent motif -->
+  <circle cx="1480" cy="120" r="36" fill="#E8D29B" opacity="0.14"/>
+  <circle cx="1494" cy="112" r="32" fill="#0B4D3A" opacity="0.8"/>
+</svg>

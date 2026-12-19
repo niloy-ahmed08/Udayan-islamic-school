@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Artistic Kaaba wall mural inside school corridor">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#073528"/>
+      <stop offset="65%" stop-color="#0B4D3A"/>
+      <stop offset="100%" stop-color="#1A6E55"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="42%" r="44%">
+      <stop offset="0%" stop-color="#E8D29B" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0B4D3A" stop-opacity="0"/>
+    </radialGradient>
+    
+  <pattern id="pk" width="64" height="64" patternUnits="userSpaceOnUse">
+    <path d="M32 4 L39 25 L60 32 L39 39 L32 60 L25 39 L4 32 L25 25 Z" fill="none" stroke="#E8D29B" stroke-opacity="0.08" stroke-width="1"/>
+    <circle cx="32" cy="32" r="5" fill="none" stroke="#E8D29B" stroke-opacity="0.08" stroke-width="1"/>
+  </pattern>
+
+  </defs>
+  <rect width="800" height="560" fill="url(#sky)"/>
+  <rect width="800" height="560" fill="url(#pk)"/>
+  <rect width="800" height="560" fill="url(#halo)"/>
+  <!-- Framed Islamic arch border -->
+  <path d="M75 560 V220 Q75 100 400 40 Q725 100 725 220 V560" fill="none" stroke="#C9A24B" stroke-width="5"/>
+  <path d="M95 560 V228 Q95 118 400 62 Q705 118 705 228 V560" fill="none" stroke="#E8D29B" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Crescent & soft stars -->
+  <circle cx="400" cy="128" r="24" fill="#E8D29B"/>
+  <circle cx="410" cy="122" r="20" fill="#0B4D3A"/>
+  <circle cx="235" cy="175" r="3" fill="#E8D29B"/>
+  <circle cx="565" cy="168" r="3.5" fill="#E8D29B"/>
+  <circle cx="620" cy="240" r="2.5" fill="#E8D29B"/>
+  <circle cx="190" cy="255" r="2.5" fill="#E8D29B"/>
+  <!-- Courtyard marble floor arcs -->
+  <ellipse cx="400" cy="495" rx="310" ry="90" fill="#FAF7F0" opacity="0.92"/>
+  <ellipse cx="400" cy="495" rx="260" ry="70" fill="none" stroke="#C9A24B" stroke-opacity="0.5" stroke-width="2"/>
+  <ellipse cx="400" cy="495" rx="205" ry="52" fill="none" stroke="#0B4D3A" stroke-opacity="0.2" stroke-width="1.5"/>
+  <!-- Kaaba (clean geometric perspective) -->
+  <g transform="translate(300, 215)">
+    <!-- Shadow -->
+    <polygon points="100,262 -10,210 100,175 210,210" fill="#0B4D3A" opacity="0.18"/>
+    <!-- Left face -->
+    <polygon points="100,45 10,82 10,222 100,262" fill="#18201E"/>
+    <!-- Right face -->
+    <polygon points="100,45 190,82 190,222 100,262" fill="#0D1412"/>
+    <!-- Top face -->
+    <polygon points="100,20 10,58 100,96 190,58" fill="#232E2B"/>
+    <!-- Kiswah Gold Band -->
+    <polygon points="100,92 10,129 10,152 100,115" fill="#C9A24B"/>
+    <polygon points="100,92 190,129 190,152 100,115" fill="#A68232"/>
+    <!-- Gold ornate line -->
+    <polygon points="100,98 10,135 10,139 100,102" fill="#F7F1E1" opacity="0.55"/>
+    <polygon points="100,98 190,135 190,139 100,102" fill="#F7F1E1" opacity="0.35"/>
+    <!-- Gold Door -->
+    <polygon points="132,162 162,150 162,218 132,232" fill="#C9A24B"/>
+    <polygon points="136,166 158,157 158,216 136,226" fill="#E8D29B" opacity="0.45"/>
+    <!-- Fix top edge overlap -->
+    <polygon points="100,45 10,82 10,96 100,59" fill="#18201E"/>
+    <polygon points="100,45 190,82 190,96 100,59" fill="#0D1412"/>
+    <polygon points="100,18 10,58 100,94 190,58" fill="#1F2B28"/>
+    <polygon points="100,88 10,125 10,147 100,110" fill="#C9A24B"/>
+    <polygon points="100,88 190,125 190,147 100,110" fill="#A68232"/>
+    <!-- Hatim semi-circle -->
+    <path d="M18 228 Q-32 248 22 268" fill="none" stroke="#C9A24B" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

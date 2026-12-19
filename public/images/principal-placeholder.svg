@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-label="Principal portrait placeholder">
+  <defs>
+    <linearGradient id="pg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8F1EC"/>
+      <stop offset="100%" stop-color="#D4E4DC"/>
+    </linearGradient>
+    
+  <pattern id="pp" width="64" height="64" patternUnits="userSpaceOnUse">
+    <path d="M32 4 L39 25 L60 32 L39 39 L32 60 L25 39 L4 32 L25 25 Z" fill="none" stroke="#0B4D3A" stroke-opacity="0.06" stroke-width="1"/>
+    <circle cx="32" cy="32" r="5" fill="none" stroke="#0B4D3A" stroke-opacity="0.06" stroke-width="1"/>
+  </pattern>
+
+  </defs>
+  <rect width="600" height="720" fill="url(#pg)"/>
+  <rect width="600" height="720" fill="url(#pp)"/>
+  <!-- Decorative arch frame -->
+  <path d="M55 680 V250 Q55 95 300 50 Q545 95 545 250 V680" fill="#FAF7F0" stroke="#C9A24B" stroke-width="4"/>
+  <!-- Respectful dignified scholar silhouette -->
+  <g transform="translate(300, 385)">
+    <!-- Shoulders / Jubba -->
+    <path d="M-165 265 Q-155 110 -55 72 L55 72 Q155 110 165 265 Z" fill="#0B4D3A"/>
+    <path d="M-24 72 L0 125 L24 72 Z" fill="#FAF7F0"/>
+    <path d="M-165 265 Q-110 215 0 215 Q110 215 165 265" fill="#073528" opacity="0.35"/>
+    <!-- Neck -->
+    <rect x="-24" y="25" width="48" height="58" rx="16" fill="#C9D8D0"/>
+    <!-- Head & Cap/Tupi -->
+    <circle cx="0" cy="-35" r="68" fill="#DDE8E2" stroke="#0B4D3A" stroke-width="3"/>
+    <path d="M-64 -58 Q-58 -122 0 -122 Q58 -122 64 -58 Z" fill="#0B4D3A"/>
+    <rect x="-66" y="-66" width="132" height="14" rx="4" fill="#C9A24B"/>
+  </g>
+  <!-- Subtle gold bottom band -->
+  <rect x="130" y="612" width="340" height="44" rx="22" fill="#0B4D3A"/>
+  <text x="300" y="640" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#FAF7F0" font-weight="600">অধ্যক্ষের ছবি এখানে যুক্ত হবে</text>
+</svg>

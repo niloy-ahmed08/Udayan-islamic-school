@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Quran calligraphy decorative wall panel">
+  <defs>
+    <linearGradient id="iv" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#EDE4CE"/>
+    </linearGradient>
+    
+  <pattern id="pc" width="64" height="64" patternUnits="userSpaceOnUse">
+    <path d="M32 4 L39 25 L60 32 L39 39 L32 60 L25 39 L4 32 L25 25 Z" fill="none" stroke="#C9A24B" stroke-opacity="0.14" stroke-width="1"/>
+    <circle cx="32" cy="32" r="5" fill="none" stroke="#C9A24B" stroke-opacity="0.14" stroke-width="1"/>
+  </pattern>
+
+  </defs>
+  <rect width="800" height="560" fill="url(#iv)"/>
+  <rect width="800" height="560" fill="url(#pc)"/>
+  <!-- Outer decorative wooden & gold frame -->
+  <rect x="64" y="48" width="672" height="464" rx="22" fill="#0B4D3A" stroke="#C9A24B" stroke-width="8"/>
+  <rect x="88" y="72" width="624" height="416" rx="14" fill="none" stroke="#E8D29B" stroke-opacity="0.55" stroke-width="2"/>
+  <!-- Corner 8-point rosettes -->
+  <g fill="#C9A24B" opacity="0.8">
+    <circle cx="110" cy="94" r="10"/><circle cx="690" cy="94" r="10"/>
+    <circle cx="110" cy="466" r="10"/><circle cx="690" cy="466" r="10"/>
+  </g>
+  <!-- Center radial medallion -->
+  <circle cx="400" cy="280" r="158" fill="#073528" stroke="#C9A24B" stroke-width="4"/>
+  <circle cx="400" cy="280" r="142" fill="none" stroke="#E8D29B" stroke-dasharray="6 6" stroke-width="1.5"/>
+  <!-- Arabic Calligraphy -->
+  <text x="400" y="274" text-anchor="middle" font-family="Amiri, Georgia, serif" font-size="68" fill="#E8D29B" direction="rtl">اقْرَأْ بِاسْمِ رَبِّكَ</text>
+  <text x="400" y="326" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#FAF7F0" opacity="0.88" letter-spacing="1.5">READ IN THE NAME OF YOUR LORD</text>
+  <line x1="305" y1="350" x2="495" y2="350" stroke="#C9A24B" stroke-width="1.5" opacity="0.7"/>
+  <text x="400" y="378" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#E8D29B" opacity="0.9">সূরা আল-আলাক : ১</text>
+</svg>

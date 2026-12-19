@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Udayan Islamic School campus video preview">
+  <defs>
+    <linearGradient id="vg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#073528"/>
+      <stop offset="50%" stop-color="#0B4D3A"/>
+      <stop offset="100%" stop-color="#17614B"/>
+    </linearGradient>
+    
+  <pattern id="pv" width="64" height="64" patternUnits="userSpaceOnUse">
+    <path d="M32 4 L39 25 L60 32 L39 39 L32 60 L25 39 L4 32 L25 25 Z" fill="none" stroke="#E8D29B" stroke-opacity="0.08" stroke-width="1"/>
+    <circle cx="32" cy="32" r="5" fill="none" stroke="#E8D29B" stroke-opacity="0.08" stroke-width="1"/>
+  </pattern>
+
+  </defs>
+  <rect width="1280" height="720" fill="url(#vg)"/>
+  <rect width="1280" height="720" fill="url(#pv)"/>
+  <!-- Architectural arches silhouette -->
+  <path d="M120 720 V340 Q120 190 310 120 Q500 190 500 340 V720" fill="#062B20" opacity="0.5"/>
+  <path d="M780 720 V340 Q780 190 970 120 Q1160 190 1160 340 V720" fill="#062B20" opacity="0.5"/>
+  <!-- Gold frame lines -->
+  <rect x="44" y="44" width="1192" height="632" rx="24" fill="none" stroke="#C9A24B" stroke-opacity="0.4" stroke-width="2"/>
+  <text x="640" y="218" text-anchor="middle" font-family="Amiri, Georgia, serif" font-size="48" fill="#E8D29B" direction="rtl">وَقُل رَّبِّ زِدْنِي عِلْمًا</text>
+  <text x="640" y="286" text-anchor="middle" font-family="sans-serif" font-size="40" fill="#FAF7F0" font-weight="700">উদয়ন ইসলামিক স্কুল — পরিচিতি ভিডিও</text>
+  <text x="640" y="330" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#E8D29B" opacity="0.9">শ্রেণিকক্ষ, কুরআন শিক্ষা ও সহ-শিক্ষা কার্যক্রমের এক ঝলক</text>
+</svg>
