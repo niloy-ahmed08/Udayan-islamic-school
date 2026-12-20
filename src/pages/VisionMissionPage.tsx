@@ -11,11 +11,11 @@ export function VisionMissionPage() {
   const coreValues = [
     {
       bn: 'শিশুর প্রতি ভালোবাসা, সম্মান ও শারীরিক শাস্তিমুক্ত শিক্ষণ পরিবেশ',
-      en: 'Warmth, dignity, and strictly corporal-punishment-free classrooms',
+      en: 'Warmth, dignity, And strictly Crporal-punishment-free classrooms',
     },
     {
       bn: 'কুরআন-সুন্নাহর আলোকে সততা, সালাত ও আদব-আখলাক অনুশীলন',
-      en: 'Honesty, Salah, and Prophetic manners rooted in the Quran & Sunnah',
+      en: 'Honesty, Salah, And Prophetic manners rooted in the Quran & Sunnah',
     },
     {
       bn: 'বাংলা, ইংরেজি ও আরবি—এই ত্রিভাষিক ভিত্তি গড়ে তোলা',
@@ -23,7 +23,7 @@ export function VisionMissionPage() {
     },
     {
       bn: 'অভিভাবকদের সাথে স্বচ্ছ যোগাযোগ ও যৌথ দায়িত্ববোধ',
-      en: 'Transparent communication and active partnership with parents',
+      en: 'Transparent communications and active partnership with parents',
     },
   ];
 
