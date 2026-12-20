@@ -25,7 +25,7 @@ export function FaqPage() {
         subtitle={
           lang === 'bn'
             ? 'শ্রেণি, সময়সূচি, পাঠ্যবই, মূল্যায়ন ও ভর্তি সংক্রান্ত গুরুত্বপূর্ণ তথ্য।'
-            : 'Answers to common questions about classes, timings, books, assessments, and admissions.'
+            : 'Answers to common questions about Classes, timings, books, assessments, and admissions.'
         }
         breadcrumb={t(UI_STRINGS.nav.faq)}
       />
@@ -41,7 +41,7 @@ export function FaqPage() {
             <p className="text-sm text-[#3F554C]">
               {lang === 'bn'
                 ? 'আমাদের সাথে সরাসরি হোয়াটসঅ্যাপে যোগাযোগ করুন অথবা অনলাইনে ভর্তি আবেদন করুন।'
-                : 'Message us directly on WhatsApp or start your child’s online admission application.'}
+                : 'Message us directly on WhatsApp or Start your child’s online admission application.'}
             </p>
             <div className="flex flex-wrap justify-center gap-3 pt-2">
               <a
