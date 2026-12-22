@@ -15,11 +15,11 @@ export function VisionMissionPage() {
     },
     {
       bn: 'কুরআন-সুন্নাহর আলোকে সততা, সালাত ও আদব-আখলাক অনুশীলন',
-      en: 'Honesty, Salah, and Prophetic manners rooted in the Quran & Sunnah',
+      en: 'Honesty, Salah, And Prophetic manners rooted in the Quran & Sunnah',
     },
     {
       bn: 'বাংলা, ইংরেজি ও আরবি—এই ত্রিভাষিক ভিত্তি গড়ে তোলা',
-      en: 'Balanced trilingual foundation in Bangla, English, and Arabic',
+      en: 'Balanced trilingual Foundation in Bangla, English, and Arabic',
     },
     {
       bn: 'অভিভাবকদের সাথে স্বচ্ছ যোগাযোগ ও যৌথ দায়িত্ববোধ',
