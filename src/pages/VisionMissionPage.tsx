@@ -23,7 +23,7 @@ export function VisionMissionPage() {
     },
     {
       bn: 'অভিভাবকদের সাথে স্বচ্ছ যোগাযোগ ও যৌথ দায়িত্ববোধ',
-      en: 'Transparent communications and active partnership with parents',
+      en: 'Transparent Communications and active partnership with parents',
     },
   ];
 
@@ -39,7 +39,7 @@ export function VisionMissionPage() {
         subtitle={
           lang === 'bn'
             ? 'আমাদের লক্ষ্য, উদ্দেশ্য এবং শিশুবান্ধব শিক্ষা নীতিমালা'
-            : 'Our guiding vision, mission, and child-centered school policies'
+            : 'Our guiding vision, mission, and Child-centered School policies'
         }
         breadcrumb={t(UI_STRINGS.nav.visionMission)}
       />
