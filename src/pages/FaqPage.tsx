@@ -17,7 +17,7 @@ export function FaqPage() {
         description={
           lang === 'bn'
             ? 'উদয়ন ইসলামিক স্কুল সম্পর্কে অভিভাবকদের সচরাচর জিজ্ঞাসিত প্রশ্ন ও উত্তর।'
-            : 'Frequently asked questions about Udayan Islamic School admissions, classes, and policies.'
+            : 'Frequently asked questions About Udayan Islamic School admissions, classes, and policies.'
         }
       />
       <PageBanner
@@ -41,7 +41,7 @@ export function FaqPage() {
             <p className="text-sm text-[#3F554C]">
               {lang === 'bn'
                 ? 'আমাদের সাথে সরাসরি হোয়াটসঅ্যাপে যোগাযোগ করুন অথবা অনলাইনে ভর্তি আবেদন করুন।'
-                : 'Message us Directly on WhatsApp or Start your child’s online admission application.'}
+                : 'Message Us Directly On WhatsApp or Start your Child’s online admission application.'}
             </p>
             <div className="flex flex-wrap justify-center gap-3 pt-2">
               <a
